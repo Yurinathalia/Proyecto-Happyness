@@ -477,8 +477,6 @@ button {
     font-size: 22px;
     color: #FFD700;
     margin: 0;
-    cursor: pointer;
-    transition: color 0.3s ease;
 }
 
 .footer-left h2:hover,
@@ -520,7 +518,7 @@ button {
 
 @media (min-width: 352px) and (max-width: 480px) {
     .nave {
-        width: 403px;
+        width: 100%;
     }
 
     .nave img {
@@ -643,10 +641,11 @@ button {
     }
 
     .porce {
-        width: 330px;
-        margin-left: 40px;
+        box-sizing: border-box;
+        width: 100%;
+        margin: 20px 0;
+        padding: 20px;
         height: 200px;
-        margin-top: 40px;
         display: flex;
         flex-wrap: wrap;
     }
@@ -659,6 +658,7 @@ button {
     .ha {
         margin-left: 190px;
         margin-top: -230px;
+        width: 200px;
     }
 
     .ha h1 {
@@ -687,11 +687,12 @@ button {
     }
 
     .abo {
-        width: 403px;
+        width: 100%;
     }
 
     .tis {
-        margin-left: -140px;
+        margin-left: 0;
+        width: 100%;
     }
 
     .tis h1 {
@@ -718,7 +719,11 @@ button {
     }
 
     .con3 {
-        width: 403px;
+        box-sizing: border-box;
+        width: 100%;
+        padding-left: 100px;
+        margin: 140px 0 0 0;
+        
     }
 
     .con3 img {
@@ -727,6 +732,10 @@ button {
         height: 150px;
         margin-top: -100px;
         margin-bottom: 30px;
+    }
+
+    .we{
+        width: auto;
     }
 
     .our {
@@ -750,7 +759,7 @@ button {
     }
 
     .try {
-        width: 403px;
+        width: 100%;
     }
 
     .no {
@@ -782,7 +791,7 @@ button {
     }
 
     .cont3 {
-        width: 403px;
+        width: 100%;
     }
 
     .formulario {
@@ -828,7 +837,7 @@ button {
     }
 
     .cont4 {
-        width: 403px;
+        width: 100%;
     }
 
     .c {
@@ -859,23 +868,392 @@ button {
         margin-bottom: 10px;
     }
 
-    .footer-container{
+    .footer-container {
         margin-left: -50px;
     }
 
-    .footer-container img{
+    .footer-container img {
         width: 50px;
     }
-    .footer-links h2{
+
+    .footer-links h2 {
         font-size: 10px;
     }
 
-    .footer-bottom h3{
+    .footer-bottom h3 {
         font-size: 10px;
     }
-    .footer-social{
+
+    /* .footer-social {
         width: 80px;
+
+    } */
+
+    @media (min-width: 481px) and (max-width: 768px) {
+
+        .nave {
+            width: 600px;
+        }
+
+        .nave img {
+            width: 5px;
+            margin-left: 5px;
+        }
+
+        .nave2 {
+            display: flex;
+            flex-wrap: wrap;
+            margin-right: 10px;
+            margin-top: 22px;
+            gap: 12px;
+        }
+
+        .nave2 h1 {
+            font-size: 10px;
+        }
+
+        .cont {
+            display: flex;
+            flex-wrap: wrap;
+            margin-top: 30px;
+            margin-left: 25px;
+        }
+
+        .cont img {
+            width: 150px;
+        }
+
+        .how {
+            width: 100px;
+            margin-top: 20px;
+            margin-left: 30px;
+        }
+
+        .how h1 {
+            font-size: 12px;
+            width: 100px;
+            margin-bottom: 5px;
+        }
+
+        .how p {
+            width: 150px;
+            font-size: 7px;
+            margin-bottom: 1px;
+        }
+
+        button {
+            width: 40px;
+            padding: 4px;
+            font-size: 5px;
+        }
+
+        .cont2 {
+            margin-left: -150px;
+            width: 300px;
+            height: 30px;
+            margin-top: -270px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .amarillo {
+            margin-top: -180px;
+            padding: 200px;
+        }
+
+        .happ {
+            width: 60px;
+            margin-left: 20px;
+        }
+
+        .happ h1 {
+            margin-top: -80px;
+            width: 70px;
+            font-size: 10px;
+        }
+
+        .happ p {
+            font-size: 7px;
+            margin-bottom: 5px;
+            width: 90px;
+        }
+
+        .happ h3 {
+            font-size: 7px;
+        }
+
+        .dos {
+            width: 200px;
+            margin-top: -60px;
+            margin-left: 150px;
+            gap: 30px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .dos img {
+            width: 50px;
+        }
+
+        .we h1 {
+            font-size: 10px;
+            margin-left: 230px;
+            width: 100px;
+            margin-top: -110px;
+        }
+
+        .we p {
+            font-size: 7px;
+            margin-left: 230px;
+            width: 100px;
+        }
+
+        .cuarta img {
+            width: 250px;
+            margin-left: -60px;
+            margin-top: -250px;
+        }
+
+        .porce {
+            width: 330px;
+            margin-left: 40px;
+            height: 200px;
+            margin-top: 40px;
+            display: flex;
+            flex-wrap: wrap;
+        }
+
+        .porce img {
+            width: 180px;
+            height: 200px;
+        }
+
+        .ha {
+            margin-left: 190px;
+            margin-top: -230px;
+        }
+
+        .ha h1 {
+            width: 100px;
+            font-size: 10px;
+        }
+
+        .ha p {
+            width: 100px;
+            font-size: 7px;
+        }
+
+        .boton button {
+            width: 50px;
+            height: 8px;
+            font-size: 7px;
+            margin-top: 10px;
+            padding: 7px 15px;
+        }
+
+        .des img {
+            width: 50px;
+            height: 50px;
+            margin-top: -10px;
+            margin-left: 260px;
+        }
+
+        .abo {
+            width: 403px;
+        }
+
+        .tis {
+            margin-left: -140px;
+        }
+
+        .tis h1 {
+            font-size: 10px;
+            width: 100px;
+            text-align: center;
+        }
+
+        .tis p {
+            font-size: 7px;
+            width: 200px;
+        }
+
+        .abo img {
+            width: 330px;
+            margin-left: 40px;
+            height: 220px;
+        }
+
+        .abo button {
+            margin-left: 190px;
+            margin-top: -30px;
+            margin-bottom: 15px;
+        }
+
+        .con3 {
+            width: 403px;
+        }
+
+        .con3 img {
+            width: 180px;
+            margin-left: -70px;
+            height: 150px;
+            margin-top: -100px;
+            margin-bottom: 30px;
+        }
+
+        .our {
+            width: 100px;
+            margin-top: -80px;
+        }
+
+        .our h1 {
+            width: 100px;
+            font-size: 10px;
+        }
+
+        .our p {
+            font-size: 7px;
+            width: 100px;
+            margin-bottom: 10px;
+        }
+
+        .our button {
+            margin-top: -70px;
+        }
+
+        .try {
+            width: 403px;
+        }
+
+        .no {
+            width: 100px;
+            margin-top: 80px;
+            margin-left: 30px;
+        }
+
+        .no h1 {
+            width: 100px;
+            font-size: 10px;
+        }
+
+        .no p {
+            width: 100px;
+            font-size: 7px;
+            margin-bottom: 10px;
+        }
+
+        .try img {
+            width: 100px;
+        }
+
+        .try img {
+            margin-left: 150px;
+            margin-top: -200px;
+            width: 220px;
+            margin-bottom: 20px;
+        }
+
+        .cont3 {
+            width: 403px;
+        }
+
+        .formulario {
+            width: 150px;
+            height: 200px;
+            margin-left: -60px;
+            margin-top: -50px;
+        }
+
+        .fila {
+            margin-top: -40px;
+            margin-left: -50px;
+            height: 20px;
+        }
+
+        .campo {
+            height: 600px;
+            margin-left: -50px;
+        }
+
+        .texto-form {
+            font-size: 7px;
+        }
+
+        .sub {
+            width: 100px;
+            margin-left: -50px;
+        }
+
+        .sub h1 {
+            width: 150px;
+            font-size: 10px;
+        }
+
+        .sub p {
+            width: 150px;
+            font-size: 7px;
+            margin-bottom: 10px;
+        }
+
+        .formulario form {
+            height: 200px;
+        }
+
+        .cont4 {
+            width: 403px;
+        }
+
+        .c {
+            width: 100px;
+            margin-left: 160px;
+            margin-top: -50px;
+        }
+
+        .c h1 {
+            font-size: 10px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        .c p {
+            font-size: 7px;
+            text-align: center;
+        }
+
+        .cont4 img {
+            margin-left: 10px;
+            width: 382px;
+        }
+
+        .cont4 button {
+            margin-left: 170px;
+            margin-top: 10px;
+            margin-bottom: 10px;
+        }
+
+        .footer-container {
+            margin-left: -50px;
+        }
+
+        .footer-container img {
+            width: 50px;
+        }
+
+        .footer-links h2 {
+            font-size: 10px;
+        }
+
+        .footer-bottom h3 {
+            font-size: 10px;
+        }
+
+        .footer-social {
+            width: 80px;
+
+        }
+
         
+
     }
 
 }
